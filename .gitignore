@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+extracted-skill/
+*.mp4
+*.mkv
+*.webm
+.DS_Store
+Thumbs.db
